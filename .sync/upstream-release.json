@@ -1,9 +1,9 @@
 {
   "upstreamRepo": "hugohe3/ppt-master",
   "upstreamPath": "skills",
-  "tagName": "v6.11.0",
-  "releaseUrl": "https://github.com/hugohe3/ppt-master/releases/tag/v6.11.0",
-  "publishedAt": "2026-12-07T09:01:30Z",
-  "commitSha": "f2f03da8f81bea8eec6ab680809fcf106cb20041",
-  "syncedAt": "2026-12-08T09:35:42Z"
+  "tagName": "v7.0.0",
+  "releaseUrl": "https://github.com/hugohe3/ppt-master/releases/tag/v7.0.0",
+  "publishedAt": "2026-12-14T05:35:50Z",
+  "commitSha": "cedaf60449a91a16e14a530d124cd9e230f8ad1a",
+  "syncedAt": "2026-12-14T12:08:06Z"
 }

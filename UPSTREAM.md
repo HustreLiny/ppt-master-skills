@@ -6,15 +6,15 @@ This repository mirrors the `skills/` directory from:
 
 Latest synced upstream release:
 
-`v8.0.0`
+`v8.0.2`
 
 Upstream commit:
 
-`d643acb3e500deafd46ad53f05a6b540fc96c725`
+`55c6df11c0f2655093904960d2f6692027ae124f`
 
 Upstream release:
 
-https://github.com/hugohe3/ppt-master/releases/tag/v8.0.0
+https://github.com/hugohe3/ppt-master/releases/tag/v8.0.2
 
 Source path:
 

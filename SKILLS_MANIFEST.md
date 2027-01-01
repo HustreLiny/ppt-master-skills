@@ -1,8 +1,8 @@
 # Skills manifest
 
-Synced from upstream release: `v8.4.1`
+Synced from upstream release: `v8.5.2`
 
-Upstream commit: `d30c0e26ee7ed401d98bbecef55eb79b927a72f3`
+Upstream commit: `a75f83209f125be8fc57b213def55fb6bdff04d0`
 
 Detected skill directories:
 
